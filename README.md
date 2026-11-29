@@ -1,111 +1,56 @@
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-6%2C033%20hrs%205%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-6%2C193%20hrs%2047%20mins-blue?style=flat-square)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-714%20hrs%2030%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-886%20hrs%207%20mins-blue?style=flat-square)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
-
-**🐱 My GitHub Data** 
-
-> 📦 61.7 kB Used in GitHub's Storage 
- > 
-> 🏆 166 Contributions in the Year 2026
- > 
-> 🚫 Not Opted to Hire
- > 
-> 📜 53 Public Repositories 
- > 
-> 🔑 34 Private Repositories 
- > 
 **I'm a Night 🦉** 
 
-```text
-🌞 Morning                103 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.91 % 
-🌆 Daytime                258 commits         ██████░░░░░░░░░░░░░░░░░░░   22.32 % 
-🌃 Evening                567 commits         ████████████░░░░░░░░░░░░░   49.05 % 
-🌙 Night                  228 commits         █████░░░░░░░░░░░░░░░░░░░░   19.72 % 
-```
+<svg width="720" viewBox="0 0 720 116" xmlns="http://www.w3.org/2000/svg"><text x="0" y="16" font-family="monospace" font-size="13" fill="#c9d1d9">🌞 Morning</text><text x="170" y="16" font-family="monospace" font-size="13" fill="#8b949e">110 commits</text><rect x="280" y="6" width="360" height="8" rx="4" fill="#21262D"/><rect x="280" y="6" width="34" height="8" rx="4" fill="#3B82F6"/><text x="648" y="16" font-family="monospace" font-size="12" fill="#8b949e">9.38%</text><text x="0" y="40" font-family="monospace" font-size="13" fill="#c9d1d9">🌆 Daytime</text><text x="170" y="40" font-family="monospace" font-size="13" fill="#8b949e">266 commits</text><rect x="280" y="30" width="360" height="8" rx="4" fill="#21262D"/><rect x="280" y="30" width="82" height="8" rx="4" fill="#3B82F6"/><text x="648" y="40" font-family="monospace" font-size="12" fill="#8b949e">22.68%</text><text x="0" y="64" font-family="monospace" font-size="13" fill="#c9d1d9">🌃 Evening</text><text x="170" y="64" font-family="monospace" font-size="13" fill="#8b949e">569 commits</text><rect x="280" y="54" width="360" height="8" rx="4" fill="#21262D"/><rect x="280" y="54" width="175" height="8" rx="4" fill="#3B82F6"/><text x="648" y="64" font-family="monospace" font-size="12" fill="#8b949e">48.51%</text><text x="0" y="88" font-family="monospace" font-size="13" fill="#c9d1d9">🌙 Night</text><text x="170" y="88" font-family="monospace" font-size="13" fill="#8b949e">228 commits</text><rect x="280" y="78" width="360" height="8" rx="4" fill="#21262D"/><rect x="280" y="78" width="70" height="8" rx="4" fill="#3B82F6"/><text x="648" y="88" font-family="monospace" font-size="12" fill="#8b949e">19.44%</text></svg>
 📅 **I'm Most Productive on Sunday** 
 
-```text
-Monday                   110 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.52 % 
-Tuesday                  116 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.03 % 
-Wednesday                127 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.99 % 
-Thursday                 166 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.36 % 
-Friday                   142 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.28 % 
-Saturday                 231 commits         █████░░░░░░░░░░░░░░░░░░░░   19.98 % 
-Sunday                   264 commits         ██████░░░░░░░░░░░░░░░░░░░   22.84 % 
-```
+<svg width="720" viewBox="0 0 720 188" xmlns="http://www.w3.org/2000/svg"><text x="0" y="16" font-family="monospace" font-size="13" fill="#c9d1d9">Monday</text><text x="170" y="16" font-family="monospace" font-size="13" fill="#8b949e">111 commits</text><rect x="280" y="6" width="360" height="8" rx="4" fill="#21262D"/><rect x="280" y="6" width="34" height="8" rx="4" fill="#3B82F6"/><text x="648" y="16" font-family="monospace" font-size="12" fill="#8b949e">9.46%</text><text x="0" y="40" font-family="monospace" font-size="13" fill="#c9d1d9">Tuesday</text><text x="170" y="40" font-family="monospace" font-size="13" fill="#8b949e">116 commits</text><rect x="280" y="30" width="360" height="8" rx="4" fill="#21262D"/><rect x="280" y="30" width="36" height="8" rx="4" fill="#3B82F6"/><text x="648" y="40" font-family="monospace" font-size="12" fill="#8b949e">9.89%</text><text x="0" y="64" font-family="monospace" font-size="13" fill="#c9d1d9">Wednesday</text><text x="170" y="64" font-family="monospace" font-size="13" fill="#8b949e">128 commits</text><rect x="280" y="54" width="360" height="8" rx="4" fill="#21262D"/><rect x="280" y="54" width="39" height="8" rx="4" fill="#3B82F6"/><text x="648" y="64" font-family="monospace" font-size="12" fill="#8b949e">10.91%</text><text x="0" y="88" font-family="monospace" font-size="13" fill="#c9d1d9">Thursday</text><text x="170" y="88" font-family="monospace" font-size="13" fill="#8b949e">166 commits</text><rect x="280" y="78" width="360" height="8" rx="4" fill="#21262D"/><rect x="280" y="78" width="51" height="8" rx="4" fill="#3B82F6"/><text x="648" y="88" font-family="monospace" font-size="12" fill="#8b949e">14.15%</text><text x="0" y="112" font-family="monospace" font-size="13" fill="#c9d1d9">Friday</text><text x="170" y="112" font-family="monospace" font-size="13" fill="#8b949e">156 commits</text><rect x="280" y="102" width="360" height="8" rx="4" fill="#21262D"/><rect x="280" y="102" width="48" height="8" rx="4" fill="#3B82F6"/><text x="648" y="112" font-family="monospace" font-size="12" fill="#8b949e">13.30%</text><text x="0" y="136" font-family="monospace" font-size="13" fill="#c9d1d9">Saturday</text><text x="170" y="136" font-family="monospace" font-size="13" fill="#8b949e">231 commits</text><rect x="280" y="126" width="360" height="8" rx="4" fill="#21262D"/><rect x="280" y="126" width="71" height="8" rx="4" fill="#3B82F6"/><text x="648" y="136" font-family="monospace" font-size="12" fill="#8b949e">19.69%</text><text x="0" y="160" font-family="monospace" font-size="13" fill="#c9d1d9">Sunday</text><text x="170" y="160" font-family="monospace" font-size="13" fill="#8b949e">265 commits</text><rect x="280" y="150" width="360" height="8" rx="4" fill="#21262D"/><rect x="280" y="150" width="81" height="8" rx="4" fill="#3B82F6"/><text x="648" y="160" font-family="monospace" font-size="12" fill="#8b949e">22.59%</text></svg>
 
 
 📊 **This Week I Spent My Time On** 
 
-```text
-🕑︎ Time Zone: Asia/Shanghai
-
 💬 Programming Languages: 
-TypeScript               31 hrs 31 mins      █████████████░░░░░░░░░░░░   53.34 % 
-Markdown                 12 hrs 58 mins      █████░░░░░░░░░░░░░░░░░░░░   21.95 % 
-JavaScript               3 hrs 42 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.26 % 
-CSS                      2 hrs 50 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.82 % 
-SQL                      1 hr 39 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.80 % 
+<svg width="720" viewBox="0 0 720 140" xmlns="http://www.w3.org/2000/svg"><text x="0" y="16" font-family="monospace" font-size="13" fill="#c9d1d9">TypeScript</text><text x="170" y="16" font-family="monospace" font-size="13" fill="#8b949e">6 hrs 45 mins</text><rect x="280" y="6" width="360" height="8" rx="4" fill="#21262D"/><rect x="280" y="6" width="90" height="8" rx="4" fill="#3B82F6"/><text x="648" y="16" font-family="monospace" font-size="12" fill="#8b949e">25.00%</text><text x="0" y="40" font-family="monospace" font-size="13" fill="#c9d1d9">Bash</text><text x="170" y="40" font-family="monospace" font-size="13" fill="#8b949e">5 hrs 19 mins</text><rect x="280" y="30" width="360" height="8" rx="4" fill="#21262D"/><rect x="280" y="30" width="71" height="8" rx="4" fill="#3B82F6"/><text x="648" y="40" font-family="monospace" font-size="12" fill="#8b949e">19.68%</text><text x="0" y="64" font-family="monospace" font-size="13" fill="#c9d1d9">Other</text><text x="170" y="64" font-family="monospace" font-size="13" fill="#8b949e">5 hrs 18 mins</text><rect x="280" y="54" width="360" height="8" rx="4" fill="#21262D"/><rect x="280" y="54" width="71" height="8" rx="4" fill="#3B82F6"/><text x="648" y="64" font-family="monospace" font-size="12" fill="#8b949e">19.63%</text><text x="0" y="88" font-family="monospace" font-size="13" fill="#c9d1d9">JSON</text><text x="170" y="88" font-family="monospace" font-size="13" fill="#8b949e">3 hrs 22 mins</text><rect x="280" y="78" width="360" height="8" rx="4" fill="#21262D"/><rect x="280" y="78" width="45" height="8" rx="4" fill="#3B82F6"/><text x="648" y="88" font-family="monospace" font-size="12" fill="#8b949e">12.48%</text><text x="0" y="112" font-family="monospace" font-size="13" fill="#c9d1d9">Markdown</text><text x="170" y="112" font-family="monospace" font-size="13" fill="#8b949e">3 hrs</text><rect x="280" y="102" width="360" height="8" rx="4" fill="#21262D"/><rect x="280" y="102" width="40" height="8" rx="4" fill="#3B82F6"/><text x="648" y="112" font-family="monospace" font-size="12" fill="#8b949e">11.13%</text></svg>
 
 🔥 Editors: 
-Codex Vscode             36 hrs 28 mins      ███████████████░░░░░░░░░░   61.70 % 
-VS Code                  22 hrs 35 mins      ██████████░░░░░░░░░░░░░░░   38.21 % 
-Antigravity Desktop      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
-
-🐱‍💻 Projects: 
-game_factory             57 hrs 35 mins      ████████████████████████░   97.43 % 
-asset_factory_v2         44 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.25 % 
-ru                       21 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 % 
-test3                    11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.33 % 
-bia                      5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
+<svg width="720" viewBox="0 0 720 68" xmlns="http://www.w3.org/2000/svg"><text x="0" y="16" font-family="monospace" font-size="13" fill="#c9d1d9">Antigravity Desktop</text><text x="170" y="16" font-family="monospace" font-size="13" fill="#8b949e">14 hrs 24 mins</text><rect x="280" y="6" width="360" height="8" rx="4" fill="#21262D"/><rect x="280" y="6" width="192" height="8" rx="4" fill="#3B82F6"/><text x="648" y="16" font-family="monospace" font-size="12" fill="#8b949e">53.28%</text><text x="0" y="40" font-family="monospace" font-size="13" fill="#c9d1d9">VS Code</text><text x="170" y="40" font-family="monospace" font-size="13" fill="#8b949e">12 hrs 38 mins</text><rect x="280" y="30" width="360" height="8" rx="4" fill="#21262D"/><rect x="280" y="30" width="168" height="8" rx="4" fill="#3B82F6"/><text x="648" y="40" font-family="monospace" font-size="12" fill="#8b949e">46.72%</text></svg>
 
 💻 Operating System: 
-Mac                      58 hrs 58 mins      █████████████████████████   99.79 % 
-Windows                  7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
-```
+<svg width="720" viewBox="0 0 720 44" xmlns="http://www.w3.org/2000/svg"><text x="0" y="16" font-family="monospace" font-size="13" fill="#c9d1d9">Mac</text><text x="170" y="16" font-family="monospace" font-size="13" fill="#8b949e">27 hrs 3 mins</text><rect x="280" y="6" width="360" height="8" rx="4" fill="#21262D"/><rect x="280" y="6" width="360" height="8" rx="4" fill="#3B82F6"/><text x="648" y="16" font-family="monospace" font-size="12" fill="#8b949e">100.00%</text></svg>
+
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 56 hrs 6 mins (94.93%)
+⏱ AI Coding Time: 25 hrs 51 mins (95.57%)
 
-✍️ 19,755 lines written by AI, 130 lines written by hand (99.35% AI-written)
+✍️ 0 lines written by AI, 1,407 lines written by hand (0.0% AI-written)
 
-🔤 26,740,984 Input Tokens, 4,359,581 Output Tokens
+🔤 3,358,125 Input Tokens, 474,614 Output Tokens
 
-💵 $1261.68 Estimated AI Cost This Week
+💵 $17.15 Estimated AI Cost This Week
 
-🧠 96 AI Sessions, 429 AI Prompts
+🧠 86 AI Sessions, 419 AI Prompts
 
-GPT                      20,626 lines        █████████████████████████   100.00 % 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+<svg width="720" viewBox="0 0 720 44" xmlns="http://www.w3.org/2000/svg"><text x="0" y="16" font-family="monospace" font-size="13" fill="#c9d1d9">Gemini</text><text x="170" y="16" font-family="monospace" font-size="13" fill="#8b949e">0 lines</text><rect x="280" y="6" width="360" height="8" rx="4" fill="#21262D"/><rect x="280" y="6" width="0" height="8" rx="4" fill="#3B82F6"/><text x="648" y="16" font-family="monospace" font-size="12" fill="#8b949e">0.00%</text></svg>
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.35% of written lines came from AI
-📄 Detailed Prompter — average 587 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.8% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 85 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Go** 
 
-```text
-Go                       13 repos            █████░░░░░░░░░░░░░░░░░░░░   20.31 % 
-JavaScript               8 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
-Shell                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
-Swift                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.56 % 
-Rust                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.56 % 
-```
+<svg width="720" viewBox="0 0 720 140" xmlns="http://www.w3.org/2000/svg"><text x="0" y="16" font-family="monospace" font-size="13" fill="#c9d1d9">Go</text><text x="170" y="16" font-family="monospace" font-size="13" fill="#8b949e">13 repos</text><rect x="280" y="6" width="360" height="8" rx="4" fill="#21262D"/><rect x="280" y="6" width="72" height="8" rx="4" fill="#3B82F6"/><text x="648" y="16" font-family="monospace" font-size="12" fill="#8b949e">20.00%</text><text x="0" y="40" font-family="monospace" font-size="13" fill="#c9d1d9">JavaScript</text><text x="170" y="40" font-family="monospace" font-size="13" fill="#8b949e">9 repos</text><rect x="280" y="30" width="360" height="8" rx="4" fill="#21262D"/><rect x="280" y="30" width="50" height="8" rx="4" fill="#3B82F6"/><text x="648" y="40" font-family="monospace" font-size="12" fill="#8b949e">13.85%</text><text x="0" y="64" font-family="monospace" font-size="13" fill="#c9d1d9">Shell</text><text x="170" y="64" font-family="monospace" font-size="13" fill="#8b949e">2 repos</text><rect x="280" y="54" width="360" height="8" rx="4" fill="#21262D"/><rect x="280" y="54" width="11" height="8" rx="4" fill="#3B82F6"/><text x="648" y="64" font-family="monospace" font-size="12" fill="#8b949e">3.08%</text><text x="0" y="88" font-family="monospace" font-size="13" fill="#c9d1d9">Swift</text><text x="170" y="88" font-family="monospace" font-size="13" fill="#8b949e">1 repo</text><rect x="280" y="78" width="360" height="8" rx="4" fill="#21262D"/><rect x="280" y="78" width="6" height="8" rx="4" fill="#3B82F6"/><text x="648" y="88" font-family="monospace" font-size="12" fill="#8b949e">1.54%</text><text x="0" y="112" font-family="monospace" font-size="13" fill="#c9d1d9">Rust</text><text x="170" y="112" font-family="monospace" font-size="13" fill="#8b949e">1 repo</text><rect x="280" y="102" width="360" height="8" rx="4" fill="#21262D"/><rect x="280" y="102" width="6" height="8" rx="4" fill="#3B82F6"/><text x="648" y="112" font-family="monospace" font-size="12" fill="#8b949e">1.54%</text></svg>
 
 
 
-**Timeline**
 
-![Lines of Code chart](https://raw.githubusercontent.com/youtiaoguagua/youtiaoguagua/master/assets/bar_graph.png)
-
-
- Last Updated on 31/10/2026 21:54:18 UTC
+ Last Updated on 2026-11-29 UTC
 <!--END_SECTION:waka-->
