@@ -9,7 +9,7 @@
 
 > 📦 68.7 kB Used in GitHub's Storage 
  > 
-> 🏆 183 Contributions in the Year 2026
+> 🏆 185 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -44,46 +44,46 @@ Sunday                   266 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TypeScript               6 hrs 45 mins       ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
-Bash                     5 hrs 19 mins       █████░░░░░░░░░░░░░░░░░░░░   19.68 % 
-Other                    5 hrs 18 mins       █████░░░░░░░░░░░░░░░░░░░░   19.63 % 
-JSON                     3 hrs 22 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.48 % 
-Markdown                 3 hrs               ███░░░░░░░░░░░░░░░░░░░░░░   11.13 % 
+Other                    5 hrs 21 mins       ███████░░░░░░░░░░░░░░░░░░   27.22 % 
+TypeScript               3 hrs 39 mins       █████░░░░░░░░░░░░░░░░░░░░   18.64 % 
+JSON                     3 hrs 22 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.17 % 
+Bash                     3 hrs 15 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.54 % 
+Markdown                 2 hrs 13 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.32 % 
 
 🔥 Editors: 
-Antigravity Desktop      14 hrs 24 mins      █████████████░░░░░░░░░░░░   53.28 % 
-VS Code                  12 hrs 38 mins      ████████████░░░░░░░░░░░░░   46.72 % 
+Antigravity Desktop      10 hrs 29 mins      █████████████░░░░░░░░░░░░   53.31 % 
+VS Code                  9 hrs 11 mins       ████████████░░░░░░░░░░░░░   46.69 % 
 
 🐱‍💻 Projects: 
-game_factory             15 hrs 33 mins      ██████████████░░░░░░░░░░░   57.49 % 
-suanming                 3 hrs 49 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.16 % 
-game_tmp                 3 hrs 39 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.50 % 
-Unknown Project          2 hrs 14 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.26 % 
-view                     1 hr 38 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.08 % 
+game_factory             7 hrs 44 mins       ██████████░░░░░░░░░░░░░░░   39.34 % 
+suanming                 3 hrs 49 mins       █████░░░░░░░░░░░░░░░░░░░░   19.48 % 
+game_tmp                 3 hrs 40 mins       █████░░░░░░░░░░░░░░░░░░░░   18.64 % 
+Unknown Project          2 hrs 39 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.49 % 
+view                     1 hr 38 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.36 % 
 
 💻 Operating System: 
-Mac                      27 hrs 3 mins       █████████████████████████   100.00 % 
+Mac                      19 hrs 40 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 25 hrs 51 mins (95.57%)
+⏱ AI Coding Time: 18 hrs 39 mins (94.88%)
 
-✍️ 0 lines written by AI, 1,407 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 1,390 lines written by hand (0.0% AI-written)
 
-🔤 3,358,125 Input Tokens, 474,614 Output Tokens
+🔤 2,169,324 Input Tokens, 372,382 Output Tokens
 
-💵 $17.15 Estimated AI Cost This Week
+💵 $12.05 Estimated AI Cost This Week
 
-🧠 86 AI Sessions, 419 AI Prompts
+🧠 73 AI Sessions, 276 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 85 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
+📝 Concise Prompter — average 50 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -104,5 +104,5 @@ Rust                     1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/youtiaoguagua/youtiaoguagua/master/assets/bar_graph.png)
 
 
- Last Updated on 29/11/2026 13:51:37 UTC
+ Last Updated on 30/11/2026 00:49:14 UTC
 <!--END_SECTION:waka-->
