@@ -1,7 +1,7 @@
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-6%2C193%20hrs%2047%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-6%2C194%20hrs%2048%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-886%20hrs%2033%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-888%20hrs%2015%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-3-blue?style=flat)
 
@@ -44,47 +44,49 @@ Sunday                   266 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    5 hrs 55 mins       █████████░░░░░░░░░░░░░░░░   35.08 % 
-Bash                     3 hrs 14 mins       █████░░░░░░░░░░░░░░░░░░░░   19.20 % 
-Markdown                 3 hrs 6 mins        █████░░░░░░░░░░░░░░░░░░░░   18.43 % 
-TypeScript               2 hrs 42 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.08 % 
-JSON                     59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.85 % 
+Other                    6 hrs 40 mins       ████████████░░░░░░░░░░░░░   47.05 % 
+Markdown                 3 hrs 29 mins       ██████░░░░░░░░░░░░░░░░░░░   24.64 % 
+TypeScript               2 hrs 40 mins       █████░░░░░░░░░░░░░░░░░░░░   18.85 % 
+JSON                     58 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.93 % 
+YAML                     18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.23 % 
 
 🔥 Editors: 
-Antigravity Desktop      10 hrs 52 mins      ████████████████░░░░░░░░░   64.40 % 
-VS Code                  6 hrs               █████████░░░░░░░░░░░░░░░░   35.60 % 
+Antigravity Desktop      9 hrs 36 mins       █████████████████░░░░░░░░   67.73 % 
+VS Code                  4 hrs 26 mins       ████████░░░░░░░░░░░░░░░░░   31.33 % 
+Codex Vscode             8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.94 % 
 
 🐱‍💻 Projects: 
-suanming                 3 hrs 49 mins       ██████░░░░░░░░░░░░░░░░░░░   22.69 % 
-game_tmp                 3 hrs 40 mins       █████░░░░░░░░░░░░░░░░░░░░   21.72 % 
-view                     3 hrs 20 mins       █████░░░░░░░░░░░░░░░░░░░░   19.78 % 
-game_factory             2 hrs 59 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.67 % 
-Unknown Project          2 hrs 55 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.33 % 
+game_tmp                 3 hrs 40 mins       ██████░░░░░░░░░░░░░░░░░░░   25.84 % 
+Unknown Project          3 hrs 39 mins       ██████░░░░░░░░░░░░░░░░░░░   25.83 % 
+view                     3 hrs 20 mins       ██████░░░░░░░░░░░░░░░░░░░   23.53 % 
+game_factory             2 hrs 59 mins       █████░░░░░░░░░░░░░░░░░░░░   21.03 % 
+bot                      23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.75 % 
 
 💻 Operating System: 
-Mac                      16 hrs 53 mins      █████████████████████████   100.00 % 
+Mac                      14 hrs 11 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 15 hrs 33 mins (92.18%)
+⏱ AI Coding Time: 12 hrs 58 mins (91.46%)
 
-✍️ 0 lines written by AI, 1,327 lines written by hand (0.0% AI-written)
+✍️ 3 lines written by AI, 1,316 lines written by hand (0.23% AI-written)
 
-🔤 1,555,462 Input Tokens, 328,352 Output Tokens
+🔤 1,108,021 Input Tokens, 311,812 Output Tokens
 
-💵 $9.55 Estimated AI Cost This Week
+💵 $7.91 Estimated AI Cost This Week
 
-🧠 66 AI Sessions, 327 AI Prompts
+🧠 72 AI Sessions, 264 AI Prompts
 
+GPT                      3 lines             █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 83 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0.23% of written lines came from AI
+📝 Concise Prompter — average 156 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🔍 Hands-On Reviewer — 99.77% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Go** 
@@ -104,5 +106,5 @@ Rust                     1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/youtiaoguagua/youtiaoguagua/master/assets/bar_graph.png)
 
 
- Last Updated on 01/12/2026 08:53:10 UTC
+ Last Updated on 02/12/2026 15:29:29 UTC
 <!--END_SECTION:waka-->
