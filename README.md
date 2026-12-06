@@ -1,7 +1,7 @@
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-6%2C195%20hrs%2038%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-892%20hrs%2019%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-892%20hrs%2038%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -44,48 +44,47 @@ Sunday                   266 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    5 hrs 41 mins       ██████████████████░░░░░░░   73.58 % 
-Markdown                 1 hr 43 mins        ██████░░░░░░░░░░░░░░░░░░░   22.20 % 
-TypeScript               11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.44 % 
-JSON                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.69 % 
-TSConfig                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
+Other                    5 hrs 10 mins       ██████████████████░░░░░░░   73.59 % 
+Markdown                 1 hr 43 mins        ██████░░░░░░░░░░░░░░░░░░░   24.44 % 
+JSON                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.86 % 
+TSConfig                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
 
 🔥 Editors: 
-Antigravity Desktop      6 hrs 1 min         ███████████████████░░░░░░   77.81 % 
-VS Code                  1 hr 34 mins        █████░░░░░░░░░░░░░░░░░░░░   20.45 % 
-Codex Vscode             8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.73 % 
+Antigravity Desktop      5 hrs 34 mins       ████████████████████░░░░░   79.44 % 
+VS Code                  1 hr 18 mins        █████░░░░░░░░░░░░░░░░░░░░   18.66 % 
+Codex Vscode             8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.91 % 
 
 🐱‍💻 Projects: 
-Unknown Project          4 hrs 29 mins       ███████████████░░░░░░░░░░   58.02 % 
-view                     2 hrs 25 mins       ████████░░░░░░░░░░░░░░░░░   31.41 % 
-bot                      23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.04 % 
-game_factory             20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.41 % 
-game_tmp                 4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.98 % 
+Unknown Project          4 hrs 10 mins       ███████████████░░░░░░░░░░   59.44 % 
+view                     2 hrs 8 mins        ████████░░░░░░░░░░░░░░░░░   30.57 % 
+bot                      23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.55 % 
+game_factory             9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.18 % 
+game_tmp                 8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.12 % 
 
 💻 Operating System: 
-Mac                      7 hrs 44 mins       █████████████████████████   100.00 % 
+Mac                      7 hrs 1 min         █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 7 hrs 17 mins (94.18%)
+⏱ AI Coding Time: 6 hrs 35 mins (93.93%)
 
 ✍️ 3 lines written by AI, 24 lines written by hand (11.11% AI-written)
 
-🔤 371,840 Input Tokens, 36,063 Output Tokens
+🔤 267,576 Input Tokens, 20,871 Output Tokens
 
-💵 $1.57 Estimated AI Cost This Week
+💵 $1.03 Estimated AI Cost This Week
 
-🧠 24 AI Sessions, 189 AI Prompts
+🧠 23 AI Sessions, 172 AI Prompts
 
 GPT                      3 lines             █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 11.11% of written lines came from AI
-📝 Concise Prompter — average 194 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
+📝 Concise Prompter — average 210 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
 🔍 Hands-On Reviewer — 97.64% of changed lines were hand-edited
 ```
 
@@ -106,5 +105,5 @@ Rust                     1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/youtiaoguagua/youtiaoguagua/master/assets/bar_graph.png)
 
 
- Last Updated on 05/12/2026 01:27:02 UTC
+ Last Updated on 06/12/2026 00:39:43 UTC
 <!--END_SECTION:waka-->
