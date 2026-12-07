@@ -1,7 +1,7 @@
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-6%2C195%20hrs%2038%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-892%20hrs%2038%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-892%20hrs%2043%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -44,31 +44,31 @@ Sunday                   266 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    5 hrs 10 mins       ██████████████████░░░░░░░   73.59 % 
-Markdown                 1 hr 43 mins        ██████░░░░░░░░░░░░░░░░░░░   24.44 % 
-JSON                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.86 % 
-TSConfig                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
+Other                    4 hrs 44 mins       ██████████████████░░░░░░░   71.86 % 
+Markdown                 1 hr 43 mins        ███████░░░░░░░░░░░░░░░░░░   26.05 % 
+JSON                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.98 % 
+TSConfig                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
 
 🔥 Editors: 
-Antigravity Desktop      5 hrs 34 mins       ████████████████████░░░░░   79.44 % 
-VS Code                  1 hr 18 mins        █████░░░░░░░░░░░░░░░░░░░░   18.66 % 
-Codex Vscode             8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.91 % 
+Antigravity Desktop      5 hrs 8 mins        ████████████████████░░░░░   78.09 % 
+VS Code                  1 hr 18 mins        █████░░░░░░░░░░░░░░░░░░░░   19.88 % 
+Codex Vscode             8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.03 % 
 
 🐱‍💻 Projects: 
-Unknown Project          4 hrs 10 mins       ███████████████░░░░░░░░░░   59.44 % 
-view                     2 hrs 8 mins        ████████░░░░░░░░░░░░░░░░░   30.57 % 
-bot                      23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.55 % 
-game_factory             9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.18 % 
-game_tmp                 8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.12 % 
+Unknown Project          3 hrs 45 mins       ██████████████░░░░░░░░░░░   56.99 % 
+view                     2 hrs 8 mins        ████████░░░░░░░░░░░░░░░░░   32.58 % 
+bot                      23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.91 % 
+game_factory             9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.32 % 
+game_tmp                 8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.03 % 
 
 💻 Operating System: 
-Mac                      7 hrs 1 min         █████████████████████████   100.00 % 
+Mac                      6 hrs 35 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 35 mins (93.93%)
+⏱ AI Coding Time: 6 hrs 9 mins (93.53%)
 
 ✍️ 3 lines written by AI, 24 lines written by hand (11.11% AI-written)
 
@@ -76,14 +76,14 @@ Mac                      7 hrs 1 min         ███████████�
 
 💵 $1.03 Estimated AI Cost This Week
 
-🧠 23 AI Sessions, 172 AI Prompts
+🧠 22 AI Sessions, 159 AI Prompts
 
 GPT                      3 lines             █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 11.11% of written lines came from AI
-📝 Concise Prompter — average 210 characters per prompt
+📝 Concise Prompter — average 224 characters per prompt
 🔁 Iterative Prompter — average 7 prompts per session
 🔍 Hands-On Reviewer — 97.64% of changed lines were hand-edited
 ```
@@ -105,5 +105,5 @@ Rust                     1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/youtiaoguagua/youtiaoguagua/master/assets/bar_graph.png)
 
 
- Last Updated on 06/12/2026 00:39:43 UTC
+ Last Updated on 07/12/2026 00:45:02 UTC
 <!--END_SECTION:waka-->
