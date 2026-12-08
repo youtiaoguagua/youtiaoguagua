@@ -44,48 +44,47 @@ Sunday                   266 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    4 hrs 44 mins       ██████████████████░░░░░░░   71.86 % 
-Markdown                 1 hr 43 mins        ███████░░░░░░░░░░░░░░░░░░   26.05 % 
-JSON                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.98 % 
-TSConfig                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
+Other                    3 hrs 37 mins       ████████████████████░░░░░   81.23 % 
+Markdown                 49 mins             █████░░░░░░░░░░░░░░░░░░░░   18.60 % 
+TSConfig                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
 
 🔥 Editors: 
-Antigravity Desktop      5 hrs 8 mins        ████████████████████░░░░░   78.09 % 
-VS Code                  1 hr 18 mins        █████░░░░░░░░░░░░░░░░░░░░   19.88 % 
-Codex Vscode             8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.03 % 
+Antigravity Desktop      3 hrs 41 mins       █████████████████████░░░░   82.42 % 
+VS Code                  39 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.59 % 
+Codex Vscode             8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.99 % 
 
 🐱‍💻 Projects: 
-Unknown Project          3 hrs 45 mins       ██████████████░░░░░░░░░░░   56.99 % 
-view                     2 hrs 8 mins        ████████░░░░░░░░░░░░░░░░░   32.58 % 
-bot                      23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.91 % 
-game_factory             9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.32 % 
-game_tmp                 8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.03 % 
+Unknown Project          3 hrs 29 mins       ███████████████████░░░░░░   77.97 % 
+view                     27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.09 % 
+bot                      23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.72 % 
+game_tmp                 8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.00 % 
+joker                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
 
 💻 Operating System: 
-Mac                      6 hrs 35 mins       █████████████████████████   100.00 % 
+Mac                      4 hrs 28 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 9 mins (93.53%)
+⏱ AI Coding Time: 4 hrs 27 mins (99.78%)
 
-✍️ 3 lines written by AI, 24 lines written by hand (11.11% AI-written)
+✍️ 3 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
 🔤 267,576 Input Tokens, 20,871 Output Tokens
 
 💵 $1.03 Estimated AI Cost This Week
 
-🧠 22 AI Sessions, 159 AI Prompts
+🧠 21 AI Sessions, 53 AI Prompts
 
 GPT                      3 lines             █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 11.11% of written lines came from AI
-📝 Concise Prompter — average 224 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
-🔍 Hands-On Reviewer — 97.64% of changed lines were hand-edited
+🤖 AI-Driven — 100.0% of written lines came from AI
+📝 Concise Prompter — average 372 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🔍 Hands-On Reviewer — 97.06% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Go** 
@@ -105,5 +104,5 @@ Rust                     1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/youtiaoguagua/youtiaoguagua/master/assets/bar_graph.png)
 
 
- Last Updated on 07/12/2026 00:45:02 UTC
+ Last Updated on 08/12/2026 06:26:18 UTC
 <!--END_SECTION:waka-->
