@@ -44,43 +44,42 @@ Sunday                   266 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    2 hrs 52 mins       ██████████████████████░░░   86.47 % 
-Markdown                 26 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.30 % 
-TSConfig                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.23 % 
+Other                    30 mins             █████████████████████████   98.49 % 
+TSConfig                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.51 % 
 
 🔥 Editors: 
-Antigravity Desktop      2 hrs 52 mins       ██████████████████████░░░   86.34 % 
-VS Code                  27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.66 % 
+Antigravity Desktop      30 mins             █████████████████████████   98.49 % 
+VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.51 % 
 
 🐱‍💻 Projects: 
-Unknown Project          2 hrs 44 mins       █████████████████████░░░░   82.49 % 
-view                     26 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.49 % 
-game_tmp                 8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.02 % 
+Unknown Project          18 mins             ████████████████░░░░░░░░░   62.13 % 
+game_tmp                 11 mins             █████████░░░░░░░░░░░░░░░░   36.66 % 
+view                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.20 % 
 
 💻 Operating System: 
-Mac                      3 hrs 19 mins       █████████████████████████   100.00 % 
+Mac                      30 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 19 mins (99.77%)
+⏱ AI Coding Time: 30 mins (98.49%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 117,764 Input Tokens, 14,431 Output Tokens
+🔤 65,384 Input Tokens, 6,795 Output Tokens
 
-💵 $0.57 Estimated AI Cost This Week
+💵 $0.30 Estimated AI Cost This Week
 
-🧠 9 AI Sessions, 35 AI Prompts
+🧠 7 AI Sessions, 13 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 73 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+📝 Concise Prompter — average 29 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Go** 
@@ -100,5 +99,5 @@ Rust                     1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/youtiaoguagua/youtiaoguagua/master/assets/bar_graph.png)
 
 
- Last Updated on 09/12/2026 04:06:55 UTC
+ Last Updated on 10/12/2026 08:01:41 UTC
 <!--END_SECTION:waka-->
