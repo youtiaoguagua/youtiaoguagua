@@ -1,7 +1,7 @@
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-6%2C195%20hrs%2038%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-893%20hrs%2016%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-893%20hrs%2033%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -44,25 +44,25 @@ Sunday                   266 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    29 mins             █████████████████████████   100.00 % 
+Other                    54 mins             █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Antigravity Desktop      26 mins             ██████████████████████░░░   89.70 % 
-VS Code                  3 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.30 % 
+Antigravity Desktop      51 mins             ████████████████████████░   94.47 % 
+VS Code                  3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.53 % 
 
 🐱‍💻 Projects: 
-Unknown Project          18 mins             ████████████████░░░░░░░░░   64.05 % 
-game_tmp                 7 mins              ██████░░░░░░░░░░░░░░░░░░░   25.65 % 
-game_factory             3 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.30 % 
+game_tmp                 37 mins             █████████████████░░░░░░░░   69.31 % 
+view                     13 mins             ██████░░░░░░░░░░░░░░░░░░░   25.16 % 
+game_factory             3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.53 % 
 
 💻 Operating System: 
-Mac                      29 mins             █████████████████████████   100.00 % 
+Mac                      54 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 29 mins (100.0%)
+⏱ AI Coding Time: 54 mins (100.0%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
@@ -70,12 +70,12 @@ Mac                      29 mins             ███████████�
 
 💵 $0.00 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 9 AI Prompts
+🧠 4 AI Sessions, 13 AI Prompts
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 25 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
+📝 Concise Prompter — average 48 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
@@ -96,5 +96,5 @@ Rust                     1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/youtiaoguagua/youtiaoguagua/master/assets/bar_graph.png)
 
 
- Last Updated on 11/12/2026 09:33:20 UTC
+ Last Updated on 12/12/2026 10:01:48 UTC
 <!--END_SECTION:waka-->
