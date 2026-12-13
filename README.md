@@ -44,25 +44,25 @@ Sunday                   266 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    54 mins             █████████████████████████   100.00 % 
+Other                    50 mins             █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Antigravity Desktop      51 mins             ████████████████████████░   94.47 % 
-VS Code                  3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.53 % 
+Antigravity Desktop      47 mins             ███████████████████████░░   93.99 % 
+VS Code                  3 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.01 % 
 
 🐱‍💻 Projects: 
-game_tmp                 37 mins             █████████████████░░░░░░░░   69.31 % 
-view                     13 mins             ██████░░░░░░░░░░░░░░░░░░░   25.16 % 
-game_factory             3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.53 % 
+game_tmp                 33 mins             █████████████████░░░░░░░░   66.64 % 
+view                     13 mins             ███████░░░░░░░░░░░░░░░░░░   27.35 % 
+game_factory             3 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.01 % 
 
 💻 Operating System: 
-Mac                      54 mins             █████████████████████████   100.00 % 
+Mac                      50 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 54 mins (100.0%)
+⏱ AI Coding Time: 50 mins (100.0%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
@@ -70,12 +70,12 @@ Mac                      54 mins             ███████████�
 
 💵 $0.00 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 13 AI Prompts
+🧠 3 AI Sessions, 12 AI Prompts
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 48 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
+📝 Concise Prompter — average 49 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
@@ -96,5 +96,5 @@ Rust                     1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/youtiaoguagua/youtiaoguagua/master/assets/bar_graph.png)
 
 
- Last Updated on 12/12/2026 10:01:48 UTC
+ Last Updated on 13/12/2026 07:52:00 UTC
 <!--END_SECTION:waka-->
