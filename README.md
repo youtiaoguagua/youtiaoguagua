@@ -44,26 +44,23 @@ Sunday                   266 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    1 hr 7 mins         █████████████████████████   100.00 % 
+Other                    50 mins             █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Codex Vscode             50 mins             ███████████████████░░░░░░   75.26 % 
-Antigravity Desktop      13 mins             █████░░░░░░░░░░░░░░░░░░░░   20.29 % 
-VS Code                  3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 % 
+Codex Vscode             50 mins             █████████████████████████   100.00 % 
+VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🐱‍💻 Projects: 
-users-youtiaoguagua-downl50 mins             ███████████████████░░░░░░   75.26 % 
-view                     13 mins             █████░░░░░░░░░░░░░░░░░░░░   20.29 % 
-game_factory             3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 % 
+users-youtiaoguagua-downl50 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      1 hr 7 mins         █████████████████████████   100.00 % 
+Mac                      50 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 7 mins (100.0%)
+⏱ AI Coding Time: 50 mins (100.0%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
@@ -71,13 +68,13 @@ Mac                      1 hr 7 mins         ███████████�
 
 💵 $22.13 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 12 AI Prompts
+🧠 1 AI Sessions, 6 AI Prompts
 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 98 characters per prompt
+📝 Concise Prompter — average 172 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
@@ -99,5 +96,5 @@ Rust                     1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/youtiaoguagua/youtiaoguagua/master/assets/bar_graph.png)
 
 
- Last Updated on 17/12/2026 00:41:45 UTC
+ Last Updated on 17/12/2026 22:35:48 UTC
 <!--END_SECTION:waka-->
