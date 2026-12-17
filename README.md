@@ -3,7 +3,7 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-894%20hrs%2024%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-3-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -44,27 +44,26 @@ Sunday                   266 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    1 hr 10 mins        █████████████████████████   100.00 % 
+Other                    1 hr 7 mins         █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Codex Vscode             50 mins             ██████████████████░░░░░░░   71.91 % 
-Antigravity Desktop      16 mins             ██████░░░░░░░░░░░░░░░░░░░   23.83 % 
-VS Code                  3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.26 % 
+Codex Vscode             50 mins             ███████████████████░░░░░░   75.26 % 
+Antigravity Desktop      13 mins             █████░░░░░░░░░░░░░░░░░░░░   20.29 % 
+VS Code                  3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 % 
 
 🐱‍💻 Projects: 
-users-youtiaoguagua-downl50 mins             ██████████████████░░░░░░░   71.91 % 
-view                     13 mins             █████░░░░░░░░░░░░░░░░░░░░   19.38 % 
-game_tmp                 3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.45 % 
-game_factory             3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.26 % 
+users-youtiaoguagua-downl50 mins             ███████████████████░░░░░░   75.26 % 
+view                     13 mins             █████░░░░░░░░░░░░░░░░░░░░   20.29 % 
+game_factory             3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 % 
 
 💻 Operating System: 
-Mac                      1 hr 10 mins        █████████████████████████   100.00 % 
+Mac                      1 hr 7 mins         █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 10 mins (100.0%)
+⏱ AI Coding Time: 1 hr 7 mins (100.0%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
@@ -72,14 +71,14 @@ Mac                      1 hr 10 mins        ███████████�
 
 💵 $22.13 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 13 AI Prompts
+🧠 2 AI Sessions, 12 AI Prompts
 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 94 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
+📝 Concise Prompter — average 98 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
@@ -100,5 +99,5 @@ Rust                     1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/youtiaoguagua/youtiaoguagua/master/assets/bar_graph.png)
 
 
- Last Updated on 16/12/2026 08:58:31 UTC
+ Last Updated on 17/12/2026 00:41:45 UTC
 <!--END_SECTION:waka-->
