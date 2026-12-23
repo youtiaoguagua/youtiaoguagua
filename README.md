@@ -44,22 +44,46 @@ Sunday                   266 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+HTML                     38 mins             █████████░░░░░░░░░░░░░░░░   36.24 % 
+Docker                   29 mins             ███████░░░░░░░░░░░░░░░░░░   27.77 % 
+Other                    14 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.23 % 
+YAML                     12 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.54 % 
+Python                   4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.63 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+VS Code                  1 hr 23 mins        ████████████████████░░░░░   79.58 % 
+Antigravity Desktop      21 mins             █████░░░░░░░░░░░░░░░░░░░░   20.42 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+Jellyfish                1 hr 30 mins        █████████████████████░░░░   85.66 % 
+users-youtiaoguagua-proje14 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.23 % 
+models-layer-backend     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Mac                      1 hr 45 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 59 mins (56.83%)
+
+✍️ 0 lines written by AI, 4 lines written by hand (0.0% AI-written)
+
+🔤 164,886 Input Tokens, 14,679 Output Tokens
+
+💵 $1.68 Estimated AI Cost This Week
+
+🧠 2 AI Sessions, 10 AI Prompts
+
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 123 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Go** 
@@ -79,5 +103,5 @@ Rust                     1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/youtiaoguagua/youtiaoguagua/master/assets/bar_graph.png)
 
 
- Last Updated on 22/12/2026 23:40:58 UTC
+ Last Updated on 23/12/2026 23:38:22 UTC
 <!--END_SECTION:waka-->
