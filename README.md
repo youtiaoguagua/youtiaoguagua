@@ -1,7 +1,7 @@
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-6%2C195%20hrs%2038%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-6%2C197%20hrs%208%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-894%20hrs%2024%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-895%20hrs%2024%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
@@ -44,45 +44,45 @@ Sunday                   266 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-HTML                     38 mins             █████████░░░░░░░░░░░░░░░░   36.24 % 
-Docker                   29 mins             ███████░░░░░░░░░░░░░░░░░░   27.77 % 
-Other                    14 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.23 % 
-YAML                     12 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.54 % 
-Python                   4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.63 % 
+Other                    45 mins             ████████░░░░░░░░░░░░░░░░░   33.46 % 
+HTML                     38 mins             ███████░░░░░░░░░░░░░░░░░░   28.11 % 
+Docker                   29 mins             █████░░░░░░░░░░░░░░░░░░░░   21.55 % 
+YAML                     12 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.95 % 
+Python                   4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.59 % 
 
 🔥 Editors: 
-VS Code                  1 hr 23 mins        ████████████████████░░░░░   79.58 % 
-Antigravity Desktop      21 mins             █████░░░░░░░░░░░░░░░░░░░░   20.42 % 
+VS Code                  1 hr 24 mins        ████████████████░░░░░░░░░   62.07 % 
+Antigravity Desktop      51 mins             █████████░░░░░░░░░░░░░░░░   37.93 % 
 
 🐱‍💻 Projects: 
-Jellyfish                1 hr 30 mins        █████████████████████░░░░   85.66 % 
-users-youtiaoguagua-proje14 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.23 % 
-models-layer-backend     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
+Jellyfish                2 hrs               ██████████████████████░░░   88.87 % 
+users-youtiaoguagua-proje14 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.04 % 
+models-layer-backend     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
 
 💻 Operating System: 
-Mac                      1 hr 45 mins        █████████████████████████   100.00 % 
+Mac                      2 hrs 15 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 59 mins (56.83%)
+⏱ AI Coding Time: 1 hr 30 mins (66.51%)
 
 ✍️ 0 lines written by AI, 4 lines written by hand (0.0% AI-written)
 
-🔤 164,886 Input Tokens, 14,679 Output Tokens
+🔤 220,083 Input Tokens, 18,385 Output Tokens
 
-💵 $1.68 Estimated AI Cost This Week
+💵 $1.91 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 10 AI Prompts
+🧠 3 AI Sessions, 21 AI Prompts
 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 123 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
+📝 Concise Prompter — average 66 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -103,5 +103,5 @@ Rust                     1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/youtiaoguagua/youtiaoguagua/master/assets/bar_graph.png)
 
 
- Last Updated on 23/12/2026 23:38:22 UTC
+ Last Updated on 24/12/2026 23:23:53 UTC
 <!--END_SECTION:waka-->
