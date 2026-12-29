@@ -3,7 +3,7 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-897%20hrs%2056%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -44,47 +44,48 @@ Sunday                   266 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    2 hrs 47 mins       ████████████████░░░░░░░░░   64.95 % 
-HTML                     38 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.81 % 
-Docker                   29 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.35 % 
-YAML                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.71 % 
-Python                   4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.89 % 
+Other                    5 hrs 7 mins        ███████████████░░░░░░░░░░   60.11 % 
+Markdown                 58 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.54 % 
+TypeScript               51 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.01 % 
+HTML                     38 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.59 % 
+Docker                   29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.71 % 
 
 🔥 Editors: 
-VS Code                  1 hr 30 mins        █████████░░░░░░░░░░░░░░░░   35.15 % 
-Antigravity Desktop      1 hr 29 mins        █████████░░░░░░░░░░░░░░░░   34.86 % 
-Codex Vscode             1 hr 17 mins        ███████░░░░░░░░░░░░░░░░░░   29.99 % 
+Antigravity Desktop      3 hrs 44 mins       ███████████░░░░░░░░░░░░░░   43.94 % 
+VS Code                  3 hrs 11 mins       █████████░░░░░░░░░░░░░░░░   37.44 % 
+Codex Vscode             1 hr 35 mins        █████░░░░░░░░░░░░░░░░░░░░   18.62 % 
 
 🐱‍💻 Projects: 
-Jellyfish                2 hrs 42 mins       ████████████████░░░░░░░░░   63.04 % 
-ego-https-jcn70zmuicix-fe1 hr 20 mins        ████████░░░░░░░░░░░░░░░░░   31.10 % 
-users-youtiaoguagua-proje14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.81 % 
-models-layer-backend     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+Jellyfish                2 hrs 50 mins       ████████░░░░░░░░░░░░░░░░░   33.43 % 
+game_factory             2 hrs 6 mins        ██████░░░░░░░░░░░░░░░░░░░   24.73 % 
+drama                    1 hr 36 mins        █████░░░░░░░░░░░░░░░░░░░░   18.90 % 
+ego-https-jcn70zmuicix-fe1 hr 24 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.49 % 
+users-youtiaoguagua-proje32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.42 % 
 
 💻 Operating System: 
-Mac                      4 hrs 17 mins       █████████████████████████   100.00 % 
+Mac                      8 hrs 31 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 31 mins (82.36%)
+⏱ AI Coding Time: 7 hrs 28 mins (87.65%)
 
 ✍️ 0 lines written by AI, 4 lines written by hand (0.0% AI-written)
 
-🔤 479,415 Input Tokens, 81,667 Output Tokens
+🔤 1,272,313 Input Tokens, 117,229 Output Tokens
 
-💵 $14.23 Estimated AI Cost This Week
+💵 $17.86 Estimated AI Cost This Week
 
-🧠 31 AI Sessions, 58 AI Prompts
+🧠 37 AI Sessions, 109 AI Prompts
 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 179 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
+📝 Concise Prompter — average 168 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -105,5 +106,5 @@ Rust                     1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/youtiaoguagua/youtiaoguagua/master/assets/bar_graph.png)
 
 
- Last Updated on 27/12/2026 22:49:09 UTC
+ Last Updated on 29/12/2026 02:16:22 UTC
 <!--END_SECTION:waka-->
